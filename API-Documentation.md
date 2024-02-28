@@ -85,5 +85,16 @@ No body
 No body
 </code>
 
-
-
+# Update event
+## localhost:8000/event/1    : patch
+<code>
+{
+    "title": "hello test",
+    "description": "tedfdfdfst even sdsdsdfdfdsdt",
+    "eventCategoryId": 1,
+    "eventCardImage": "string",
+    "ownerId": 3,
+    "ticketTotalCount": 10,
+    "eventItenary":[{"schedule": "12 AM","description": "start"}]
+}
+</code>
