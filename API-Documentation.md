@@ -72,6 +72,12 @@ No Body
 No body
 </code>
 
+# Get details of  events
+## localhost:8000/event/1    : Get
+<code>
+No body
+</code>
+
 
 # My profile
 ## localhost:8000/profile    : Get
