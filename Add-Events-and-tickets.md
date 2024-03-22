@@ -7,7 +7,7 @@
 ## Cretae Invite
 ## Post
 `localhost:8000/invite`
-
+### PAyload
 `{
     "status": true,
     "inviterId": 3,
